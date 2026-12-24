@@ -824,6 +824,12 @@ p { margin: 0; }
     height: 100%;
     object-fit: cover;
 }
+/* Standbilder aus Handyvideos: kleiner, damit sie scharf bleiben */
+.compare__frame--video {
+    aspect-ratio: 32 / 25;
+    max-width: 620px;
+    margin-inline: auto;
+}
 .compare__after { clip-path: inset(0 0 0 var(--pos)); }
 
 .compare__handle {
@@ -1078,6 +1084,29 @@ p { margin: 0; }
     border-radius: var(--radius-lg);
     box-shadow: var(--shadow-lg);
 }
+.icon-panel {
+    display: grid;
+    place-items: center;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(110% 130% at 50% 0%, var(--green-800) 0%, var(--green-950) 100%);
+}
+.icon-panel svg {
+    width: 34%;
+    max-width: 170px;
+    fill: none;
+    stroke: var(--accent);
+    stroke-width: 1.2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+.feature-row__media .icon-panel {
+    height: auto;
+    aspect-ratio: 5 / 4;
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-lg);
+}
+.book-card.is-included .icon-panel { filter: grayscale(.7); opacity: .55; }
 .feature-row__media::before {
     content: "";
     position: absolute;
@@ -2036,7 +2065,7 @@ p { margin: 0; }
     margin: 2rem 0 .6rem;
     font-size: 1.1rem;
 }
-.legal-section h3:first-of-type { margin-top: 0; }
+.legal-section h2 + h3 { margin-top: 0; }
 .legal-block + .legal-block { margin-top: 1.6rem; }
 .legal-block h3 { margin-top: 0; }
 .legal-section p,
@@ -2049,6 +2078,21 @@ p { margin: 0; }
     margin: .9rem 0;
     padding-left: 1.2rem;
 }
+.legal-form {
+    margin-top: 1rem;
+    padding: 1.25rem 1.5rem;
+    border: 1px solid var(--line);
+    border-radius: var(--radius-sm);
+}
+.form-note,
+.map-credit {
+    margin-top: .75rem;
+    font-size: .85rem;
+    color: var(--muted);
+}
+.map-credit a { color: inherit; }
+.site-footer__bottom p + p { margin-top: .3rem; }
+.site-footer__bottom a { color: inherit; }
 .legal-section a { color: var(--green-800); font-weight: 700; }
 
 /* ==========================================
