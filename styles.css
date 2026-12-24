@@ -954,6 +954,7 @@ p { margin: 0; }
     overflow: hidden;
     padding: clamp(5rem, 10vw, 8rem) 0;
     text-align: center;
+    background: var(--green-800);
     color: var(--white);
 }
 .cta__bg {
