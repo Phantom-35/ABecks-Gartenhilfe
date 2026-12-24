@@ -58,7 +58,7 @@ document.addEventListener('DOMContentLoaded', () => {
     laubbeseitigung: { title: 'Laubbeseitigung', price: 'Nach Aufwand', features: ['Rasen & Beete säubern', 'Abtransport & Entsorgung'] },
     winterdienst: { title: 'Winterdienst-Komplettpaket', price: 'Nach Fläche und Einsatzhäufigkeit', features: ['Schneeschippen', 'Streuen bei Glätte', 'Gehwege, Einfahrten & Zugänge'], includes: ['schnee-schippen', 'salz-streuen'] },
     'schnee-schippen': { title: 'Schnee schippen', price: 'Nach Fläche und Aufwand', features: ['Gehwege & Einfahrten freiräumen', 'Räumung nach Bedarf'] },
-    'salz-streuen': { title: 'Salz streuen', price: 'Nach Fläche und Aufwand', features: ['Streuen bei Glätte und Frost', 'Zugänge sichern'] },
+    'salz-streuen': { title: 'Streudienst', price: 'Nach Fläche und Aufwand', features: ['Streuen bei Glätte und Frost', 'Streugut nach örtlicher Satzung'] },
     'weihnachtsbaum-liefern': { title: 'Weihnachtsbaum liefern', price: 'Nach Größe, Sorte und Liefergebiet', features: ['Lieferung nach Hause', 'Größe & Sorte abstimmen'] },
     'brennholz-liefern': { title: 'Brennholz liefern', price: 'Nach Menge und Liefergebiet', features: ['Lieferung bis vor die Haustür', 'Menge nach Bedarf'] },
     weihnachten: { title: 'Weihnachts-Paket', price: 'Nach Umfang / Besichtigung', features: ['Lichterketten montieren', 'Außendeko aufstellen', 'Weihnachtsbaum liefern & aufstellen', 'Abbau im Januar'], includes: ['lichterketten', 'weihnachtsdeko', 'weihnachtsbaum-liefern'] },

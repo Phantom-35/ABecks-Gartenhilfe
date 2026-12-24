@@ -41,7 +41,7 @@
         <ul>
           <li><a href="index.html">Home</a></li>
           <li><a href="leistungen.html">Leistungen</a></li>
-          <li><a href="leistungen.html#paket-buchung" class="site-nav__booking">Buchung</a></li>
+          <li><a href="leistungen.html#paket-buchung" class="site-nav__booking">Anfrage</a></li>
           <li><a href="uebermich.html">Über mich</a></li>
           <li><a href="galerie.html">Galerie</a></li>
           <li><a href="kontakt.html" aria-current="page">Kontakt</a></li>
@@ -134,7 +134,7 @@
 
               <p class="selection-card__info">
                 <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
-                <span>Unverbindliche Anfrage – nach dem Absenden melde ich mich innerhalb von 24 Stunden per E-Mail oder Telefon für einen kurzen Abstimmungstermin.</span>
+                <span>Unverbindliche Anfrage – nach dem Absenden melde ich mich in der Regel innerhalb von 24 Stunden per E-Mail oder Telefon für einen kurzen Abstimmungstermin.</span>
               </p>
             </div>
 
@@ -158,8 +158,8 @@
                   <input type="email" id="email" name="email" placeholder="ihre@mail.de" autocomplete="email" required />
                 </div>
                 <div class="form-group">
-                  <label for="telefon">Telefonnummer</label>
-                  <input type="tel" id="telefon" name="telefon" placeholder="0176 / ..." autocomplete="tel" required />
+                  <label for="telefon">Telefonnummer (freiwillig)</label>
+                  <input type="tel" id="telefon" name="telefon" placeholder="0176 / ..." autocomplete="tel" />
                 </div>
               </div>
 
@@ -172,12 +172,13 @@
                 <input type="checkbox" id="datenschutz" name="datenschutz" required />
                 <span class="checkbox-text">
                   Ich habe die <a href="rechtliches.html#datenschutz" target="_blank" rel="noopener noreferrer">Datenschutzerklärung</a>
-                  gelesen und stimme der Verarbeitung meiner Daten zur Bearbeitung meiner Anfrage zu.
+                  zur Kenntnis genommen.
                   <span class="required-asterisk">*</span>
                 </span>
               </label>
 
-              <button type="submit" class="btn btn--dark submit-btn">Anfrage absenden</button>
+              <button type="submit" class="btn btn--dark submit-btn">Unverbindlich anfragen</button>
+              <p class="form-note">Mit dem Absenden schließen Sie noch keinen Vertrag. Ihre Angaben werden über den Dienstleister Formspree (USA) an mich übermittelt.</p>
             </form>
 
             <!-- Die Erfolgsmeldung (standardmäßig versteckt) -->
@@ -251,6 +252,7 @@
         </div>
         <div class="area__map" data-reveal>
           <img src="Bilder/web/radius.webp" alt="Karte des Einsatzgebiets: 20 km rund um Meckenheim" width="1600" height="570" loading="lazy" />
+          <p class="map-credit">Kartendaten © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap</a>-Mitwirkende</p>
         </div>
       </div>
     </section>
@@ -268,7 +270,7 @@
         <ul>
           <li><a href="index.html">Home</a></li>
           <li><a href="leistungen.html">Leistungen</a></li>
-          <li><a href="leistungen.html#paket-buchung">Buchung</a></li>
+          <li><a href="leistungen.html#paket-buchung">Anfrage</a></li>
           <li><a href="uebermich.html">Über mich</a></li>
           <li><a href="galerie.html">Galerie</a></li>
           <li><a href="kontakt.html">Kontakt</a></li>
@@ -289,12 +291,15 @@
         <ul>
           <li><a href="rechtliches.html#impressum">Impressum</a></li>
           <li><a href="rechtliches.html#datenschutz">Datenschutz</a></li>
+          <li><a href="rechtliches.html#widerruf">Widerrufsrecht</a></li>
+          <li><a href="rechtliches.html#bildnachweise">Bildnachweise</a></li>
         </ul>
       </div>
     </div>
 
     <div class="container site-footer__bottom">
       <p>© 2026 ABecks Gartenservice · Alle Rechte vorbehalten</p>
+      <p>Bilder: eigene Aufnahmen, <a href="https://www.freepik.com" target="_blank" rel="noopener noreferrer">Designed by Freepik</a></p>
     </div>
   </footer>
 
